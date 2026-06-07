@@ -1,2 +1,2 @@
 # ddukddak-studio
-이미지/비디오 자동 생성 SaaS 플랫폼.
+An automated SaaS platform for seamless image and video creation.
